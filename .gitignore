@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+
+# Data (rebuilt by the notebooks)
+data/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+
+# PyCharm sample file
+main.py
